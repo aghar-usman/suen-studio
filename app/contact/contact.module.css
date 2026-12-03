@@ -24,3 +24,5 @@
   .detail { padding-block:20px; }
   .detail a { font-size:16px; }
 }
+
+@media(max-width:479px){.header{padding-bottom:32px}}

@@ -55,6 +55,9 @@ export default function Nav() {
         <a href="#main-content" className={styles.skip}>Skip to content</a>
         <div className={styles.bar}>
           <Brand />
+          <nav className={styles.desktopLinks} aria-label="Main navigation">
+            {[...LINKS.slice(1), {href:"/contact",label:"Contact"}].map(({href,label})=><Link key={href} href={href} aria-current={href===pathname?"page":undefined}>{label}<Arrow /></Link>)}
+          </nav>
           <div className={styles.controls}>
             <div className={styles.themeToggle}><ThemeToggle /></div>
             <button ref={trigger} type="button" className={styles.menuButton} onClick={openMenu} aria-expanded={open} aria-controls="site-menu" aria-haspopup="dialog"><span>Menu</span><span className={styles.menuIcon} aria-hidden="true"><i /><i /></span></button>

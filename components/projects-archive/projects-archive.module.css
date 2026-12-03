@@ -57,3 +57,5 @@
   .projectTitle { font-size:clamp(25px,7vw,30px); }
   .meta { max-width:34ch; }
 }
+
+@media(max-width:639px){.projectHeader{flex-wrap:wrap;align-items:flex-start}.projectHeader>div{flex:1 1 180px}.projectAction>span{display:inline}.projectAction{font-size:13px;gap:8px;justify-content:flex-start}.projectAction svg{width:18px;height:18px}}

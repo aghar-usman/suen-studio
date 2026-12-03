@@ -44,7 +44,7 @@ export default function SpatialStudy() {
       </svg>
       <div className={styles.bottomline}>
         <p>A change in perspective.</p>
-        <button type="button" className={styles.toggle} aria-controls={id} aria-pressed={elevation} aria-label="Show elevation instead of plan" onClick={() => setElevation(value => !value)}>
+        <button type="button" className={styles.toggle} aria-controls={id} aria-pressed={elevation} aria-label={elevation?"Show plan instead of elevation":"Show elevation instead of plan"} onClick={() => setElevation(value => !value)}>
           <span className={styles.redDot} aria-hidden="true" /><span>{elevation ? "Back to plan" : "See elevation"}</span><span className={styles.switchArrow} aria-hidden="true">↔</span>
         </button>
       </div>

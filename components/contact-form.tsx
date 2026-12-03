@@ -7,6 +7,8 @@ export default function ContactForm() {
       <p className={styles.label}>A place to begin</p>
       <h2 id="enquiry-heading" className={styles.panelHeading}>Tell us what you have in mind<span className={styles.red}>.</span></h2>
       <p className={styles.description}>A new home, a space for your business, or a different way to live in the space you have. We’d like to hear about it.</p>
+      <a href={buildContactMailto()} className={styles.primary}>Email the studio <span aria-hidden="true" className={styles.arrow}>↗</span></a>
+      <p className={styles.note}>Opens your email app with a short project brief. Share what you know; the rest can be a conversation.</p>
       <div className={styles.brief}>
         <p className={styles.label}>A few details help us start</p>
         <ul className={styles.list}>
@@ -15,8 +17,6 @@ export default function ContactForm() {
           <li><span>03</span>Your approximate timeline</li>
         </ul>
       </div>
-      <a href={buildContactMailto()} className={styles.primary}>Email the studio <span aria-hidden="true" className={styles.arrow}>↗</span></a>
-      <p className={styles.note}>Opens your email app with a short project brief. Share what you know; the rest can be a conversation.</p>
     </section>
   );
 }

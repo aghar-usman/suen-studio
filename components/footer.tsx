@@ -46,7 +46,7 @@ export default function Footer() {
 
         <div className={styles.bottomRow}>
           <p>© {new Date().getFullYear()} SU.EN Studio</p>
-          <div className={styles.credit}><span>Site by</span><a href="https://aghar-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Site by AUKT, opens in a new tab">AUKT</a></div>
+          <div className={styles.credit}><span>Site by</span><a href="https://aghar-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Site by AUKT, opens in a new tab">AUKT.</a></div>
           <button type="button" onClick={backToTop} className={styles.backToTop}><span>Back to top</span><Arrow up /></button>
         </div>
       </div>

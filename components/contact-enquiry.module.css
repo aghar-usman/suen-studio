@@ -28,3 +28,8 @@
   .list li { gap:8px; }
   .primary { padding-inline:18px; }
 }
+
+.brief{margin-top:32px}.list{margin-bottom:0}
+
+
+@media(max-width:479px){.panel>.label{margin-bottom:16px}.description{margin-block:20px 24px;line-height:1.65}.brief{margin-top:24px}}

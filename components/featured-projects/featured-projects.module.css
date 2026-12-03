@@ -94,3 +94,5 @@
   .supportingImage { aspect-ratio:3/2; }
   .projectHeader { align-items:center; }
 }
+
+@media(max-width:639px){.projectHeader{flex-wrap:wrap;align-items:flex-start}.projectIdentity{flex:1 1 180px}.viewProject>span{display:inline}.viewProject{font-size:13px;gap:8px}}
